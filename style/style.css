@@ -1,0 +1,231 @@
+:root {
+  --color-primary: #0d9696;
+  --color-secondary: #efe8f6;
+  --color-light: #f7f7f7;
+  --color-error: #f75e4b;
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+}
+
+body {
+  max-width: 1400px;
+  margin: 20px auto;
+  background-color: var(--color-light);
+}
+
+main {
+  display: flex;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  background-color: var(--color-primary);
+  color: var(--color-light);
+  padding: 20px;
+  border-radius: 25px;
+  margin-bottom: 50px;
+}
+
+header img {
+  width: 60px;
+  height: 60px;
+  margin-right: 10px;
+}
+
+footer {
+  font-size: 1.7rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  background-color: var(--color-primary);
+  color: #fff;
+  padding: 20px;
+  border-radius: 20px;
+  margin-top: 30px;
+}
+
+#products {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+#products > div {
+  box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+  margin: 0px 20px 20px 0px;
+  width: 330px;
+  padding: 15px;
+  border-radius: 20px;
+  background-color: var(--color-primary);
+}
+
+#products img {
+  width: 300px;
+  border-radius: 20px;
+}
+
+#products-info {
+  background-color: var(--color-light);
+  margin: 10px 0 0;
+  padding: 20px;
+  border-radius: 20px;
+}
+
+#products-info h3 {
+  color: var(--color-primary);
+  font-size: 1.5rem;
+}
+
+#products-info > div {
+  margin-top: 10px;
+  display: flex;
+  justify-content: space-between;
+}
+
+#products-info span {
+  color: rgb(87, 86, 86);
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+#products-info button {
+  width: 40px;
+  height: 40px;
+  line-height: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 2rem;
+  border-radius: 50%;
+  border: 2px solid var(--color-primary);
+  color: var(--color-primary);
+  box-shadow: rgba(149, 157, 165, 0.2) 0px 10px 20px;
+}
+
+#products-info button:hover {
+  background-color: var(--color-primary);
+  border-radius: 30%;
+  color: var(--color-light);
+}
+
+#cart h2 {
+  border: 2px solid var(--color-primary);
+  color: var(--color-primary);
+  padding: 20px;
+  text-align: center;
+  font-size: 1.5rem;
+  border-radius: 25px;
+}
+
+#cart-list {
+  margin-top: 30px;
+  width: 330px;
+}
+
+#cart-list h5 {
+  color: var(--color-error);
+  border: 2px solid var(--color-error);
+  padding: 40px 0;
+  text-align: center;
+  border-radius: 25px;
+  font-size: 1.3rem;
+  margin-bottom: 30px;
+}
+
+#cart-list > div {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  background-color: var(--color-primary);
+  padding: 20px;
+  border-radius: 20px;
+}
+
+#cart-list img {
+  width: 60px;
+  border-radius: 50%;
+}
+
+#cart-info {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+#cart-info h3 {
+  color: var(--color-light);
+  font-size: 1.3rem;
+  margin-bottom: 10px;
+  overflow: hidden;
+}
+
+#cart-info span {
+  color: var(--color-secondary);
+  font-weight: bolder;
+  text-align: center;
+  font-size: 1.1rem;
+}
+
+#cart-control {
+  width: 100px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#cart-control div button {
+  width: 25px;
+  height: 25px;
+  line-height: 25px;
+  border-radius: 50%;
+  border: none;
+  background-color: var(--color-secondary);
+  font-size: 1.1rem;
+  font-weight: bolder;
+  margin-right: 2px;
+}
+
+#cart-control .plus:hover,
+#cart-control .minus:hover {
+  background-color: #d0f0ff;
+  color: var(--color-primary);
+  border-radius: 30%;
+}
+
+#cart-control > button {
+  width: 100%;
+  padding: 3px;
+  border-radius: 10px;
+  border: 2px solid var(--color-error);
+  color: var(--color-error);
+  margin-top: 10px;
+  font-weight: bolder;
+}
+
+#cart-control > button:hover {
+  background-color: var(--color-error);
+  color: var(--color-light);
+}
+
+#total-price {
+  border: 2px solid var(--color-primary);
+  padding: 20px;
+  border-radius: 20px;
+  font-size: 1.3rem;
+}
+
+#total-price span {
+  color: var(--color-primary);
+  font-weight: bolder;
+}
